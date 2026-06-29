@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light;
+  --text: #222222;
+  --muted: #555555;
+  --border: #d8d8d8;
+  --background: #ffffff;
+  --link: #1f4f82;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, sans-serif;
+  line-height: 1.85;
+}
+
+.page {
+  width: min(100% - 40px, 880px);
+  margin: 0 auto;
+  padding: 72px 0 64px;
+}
+
+.page-header {
+  margin-bottom: 56px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  letter-spacing: 0;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: #111111;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.35;
+}
+
+h2 {
+  margin-top: 42px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+p {
+  margin: 16px 0 0;
+}
+
+.lead {
+  max-width: 760px;
+  color: var(--muted);
+}
+
+ul {
+  margin: 16px 0 0;
+  padding-left: 1.4em;
+}
+
+li + li {
+  margin-top: 4px;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.contact {
+  font-weight: 600;
+}
+
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 28px, 880px);
+    padding: 40px 0 48px;
+  }
+
+  .page-header {
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  h2 {
+    margin-top: 34px;
+    font-size: 1.125rem;
+  }
+}
